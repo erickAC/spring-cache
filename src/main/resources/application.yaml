@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: cache
+  datasource:
+    url: jdbc:h2:mem:testdb
+    password:
+    username:
+    driver-class-name: org.h2.Driver
+  jpa:
+    generate-ddl: true
+    hibernate:
+      ddl-auto: create
